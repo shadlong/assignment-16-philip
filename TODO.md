@@ -1,0 +1,4 @@
+- [x] Update app/layout.js to import antd CSS and add menu with navigation links
+- [x] Update app/page.js to add breadcrumb "Home" and simple content
+- [x] Create app/about/page.js with breadcrumb Home > About
+- [x] Create app/contact/page.js with breadcrumb Home > Contact

@@ -1,5 +1,8 @@
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
+import 'antd/dist/reset.css';
+import { Menu } from 'antd';
+import Link from 'next/link';
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -22,6 +25,15 @@ export default function RootLayout({ children }) {
       <body
         className={`${geistSans.variable} ${geistMono.variable} antialiased`}
       >
+        <Menu
+          mode="horizontal"
+          style={{ justifyContent: 'left' }}
+          items={[
+            { key: 'home', label: <Link href="/">Home</Link> },
+            { key: 'about', label: <Link href="/about">About</Link> },
+            { key: 'contact', label: <Link href="/contact">Contact</Link> },
+          ]}
+        />
         {children}
       </body>
     </html>
